@@ -7,7 +7,7 @@ A oficina foi criada com o objetivo da popularização da [linguagem R](https://
 Uma forma de aumentar a confiabilidade e eficiência da pesquisa é a adoção de medidas para otimizar elementos-chave do processo científico, como a padronização de métodos, disponibilização livre dos dados e códigos, e documentação relacionada.
 A maior adoção dessas práticas por cientistas institucionalizados e cientistas cidadãos é fundamental para conferência dos dados e análises, sendo possível mais avanços com outras análises sobre os dados.
 
-## Sugestões Para Replicabilidade (de acordo com [A manifesto for reproducible science](https://www.nature.com/articles/s41562-016-0021))
+### Sugestões Para Replicabilidade (de acordo com [A manifesto for reproducible science](https://www.nature.com/articles/s41562-016-0021))
 
 * Proteção contra enviesamentos cognitivos
 * Melhorar a formação metodológica
