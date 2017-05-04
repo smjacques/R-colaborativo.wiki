@@ -1,1 +1,4 @@
-Welcome to the peRmalab wiki!
+### O Que é o peRmalab?
+
+O projeto foi criado com o objetivo da popularização da [linguagem R](https://cran.r-project.org/) aplicada a análises ambientais e integração com git e GitHub. Sua utilização pode ser útil na organização de dados aberto gerados pelo Instituto Permacultura Lab e que serão disponibilizados no GitHub para acesso livre.
+O interesse de estudantes, profissionais e professores em se familiarizar com a linguagem levou ao desenvolvimento do atual material disponível conhecidos
