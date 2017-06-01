@@ -1,6 +1,6 @@
 ### O Que é a peRmalab?
 
-A oficina foi criada com o objetivo da popularização da [linguagem R](https://cran.r-project.org/) aplicada a análises de dados e a reprodutibilidade, integrando ao git e GitHub. Sua utilização no Instituto Permacultura Lab dinamiza a organização de dados aberto gerados e a consequente publicação aberta nos repositórios mantidos no GitHub.
+Esse curso foi criado com o objetivo da popularização da [linguagem R](https://cran.r-project.org/) aplicada a análises de dados e a reprodutibilidade, integrando ao git e GitHub. Sua utilização no Instituto Permacultura Lab dinamiza a organização de dados aberto gerados e a consequente publicação aberta nos repositórios mantidos no GitHub.
 
 O interesse de estudantes, profissionais e professores em se familiarizar com a linguagem levou ao desenvolvimento do atual material. A princípio uma estrutura bem introdutória, o material final é constituído por princípios de organização dos dados, criação de gráficos, algumas análises estatísticas e a integração com o GitHub para trabalhos colaborativos.
 
