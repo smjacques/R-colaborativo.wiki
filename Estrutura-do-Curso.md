@@ -1,8 +1,11 @@
 ## Sobre
 
-O workshop abordará conceitos básicos no uso da linguagem R e também de trabalhos colaborativos com o GitHub em estudos ambientais.
+O curso abordará conceitos básicos no uso da linguagem R e também de trabalhos colaborativos com o git em análise de dados e documentação de projeto.
+
 Essa introdução abordará as características do R e RStudio, como importar e trabalhar com os dados, e adequá-lo para diferentes tipos de análises estatísticas e criação de gráficos.
-Em paralelo, será apresentado como usar o R integrado ao GitHub e como organizar os arquivos da melhor forma para o trabalho entre pares, compartilhando dados, códigos e textos.
+
+Em paralelo, será apresentado como usar o R integrado ao git e como organizar os arquivos da melhor forma para o trabalho entre pares, compartilhando dados, códigos e textos.
+
 Os arquivos desenvolvidos para o curso foi baseado em materiais publicados pelo Software Carpentry e a partir de dúvidas e sugestões de alguns participantes da primeira turma.
 
 
@@ -11,7 +14,7 @@ Os arquivos desenvolvidos para o curso foi baseado em materiais publicados pelo 
 * Usar o R para análises e visualização de dados
 * Escrever funções para realizar as análises
 * Usar controle de versão (git) para rastrear alterações em seus trabalhos
-* Usar o GitHub/GitLab para compartilhar projetos com colaboradores
+* Usar o GitHub/GitLab para projetos colaborativos e documentação
 
 
 ## O que é necessário antes de começar?
@@ -36,7 +39,7 @@ Os arquivos desenvolvidos para o curso foi baseado em materiais publicados pelo 
 * Ignorar arquivos
 * Resolvendo conflito entre arquivos
 
-### GitHub/Gitlab
+### GitHub/GitLab
 
 * Escrevendo para a Web
 * Realizando forking
