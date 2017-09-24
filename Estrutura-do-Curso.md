@@ -28,7 +28,7 @@ Os arquivos desenvolvidos para o curso foi baseado em materiais publicados pelo 
 * Análises exploratórias dos dados
 * Uso da biblioteca ggplot2 para visualização dos dados
 * Escrever funções para realizar tarefas repetidas diversas vezes
-* Usar documentos reproduzíveis (knitr)
+* Usar documentos reproduzíveis (knitr/rmarkdown)
 
 ### Git
 * Criar repositório
@@ -36,7 +36,7 @@ Os arquivos desenvolvidos para o curso foi baseado em materiais publicados pelo 
 * Ignorar arquivos
 * Resolvendo conflito entre arquivos
 
-### GitHub
+### GitHub/Gitlab
 
 * Escrevendo para a Web
 * Realizando forking
