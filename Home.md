@@ -1,6 +1,6 @@
 ### O Que é o Curso "Introdução à Linguagem R para Dados Reproduzíveis"?
 
-Esse curso foi criado com o objetivo de ampliar o acesso de pessoas que queiram utilizar a [linguagem R](https://cran.r-project.org/) em análises de dados, focando no potencial para estudos colaborativos e  reprodutibilidade utilizando o sistema de controle de versão git.
+Esse curso foi criado com o objetivo de ampliar o acesso de pessoas que queiram utilizar a [linguagem R](https://cran.r-project.org/) em análises de dados, criação de gráficos e documentos dinâmicos focando no seu potencial para estudos colaborativos e  reprodutibilidade utilizando a integração com o sistema de controle de versão git.
 
 A utilização do git dinamiza a organização e compartilhamento de dados e o uso de plataformas como GitHub ou GitLab facilitam a administração desses repositórios.
 
