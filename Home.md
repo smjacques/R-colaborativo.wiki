@@ -1,10 +1,12 @@
-### O Que é a peRmalab?
+### O Que é o Curso "Introdução à Linguagem R para Dados Reproduzíveis"?
 
-Esse curso foi criado com o objetivo da popularização da [linguagem R](https://cran.r-project.org/) aplicada a análises de dados e a reprodutibilidade, integrando ao git e GitHub. Sua utilização no Instituto Permacultura Lab dinamiza a organização de dados aberto gerados e a consequente publicação aberta nos repositórios mantidos no GitHub.
+Esse curso foi criado com o objetivo de ampliar o acesso de pessoas que queiram utilizar a [linguagem R](https://cran.r-project.org/) em análises de dados, focando no potencial para estudos colaborativos e  reprodutibilidade utilizando o sistema de controle de versão git.
 
-O interesse de estudantes, profissionais e professores em se familiarizar com a linguagem levou ao desenvolvimento do atual material. A princípio uma estrutura bem introdutória, o material final é constituído por princípios de organização dos dados, criação de gráficos, algumas análises estatísticas e a integração com o GitHub para trabalhos colaborativos.
+A utilização do git dinamiza a organização e compartilhamento de dados e o uso de plataformas como GitHub ou GitLab facilitam a administração desses repositórios.
 
-### Pesquisas Reproduzíveis
+O interesse de estudantes, profissionais e professores pelo uso da linguagem levou ao desenvolvimento do atual material. O curso é constituído por princípios de organização dos dados, criação de gráficos, algumas análises estatísticas e a integração com o GitHub para trabalhos colaborativos.
+
+### Sobre Pesquisas Reproduzíveis
 
 Uma forma de aumentar a confiabilidade e eficiência da pesquisa é a adoção de medidas para otimizar elementos-chave do processo científico, como a padronização de métodos, disponibilização livre dos dados e códigos, e documentação relacionada.
 A maior adoção dessas práticas por cientistas institucionalizados e cientistas cidadãos é fundamental para conferência dos dados e análises, sendo possível mais avanços com outras análises sobre os dados.
