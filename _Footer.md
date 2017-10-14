@@ -1,1 +1,3 @@
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />A wiki <span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">"peRmalab - R para Análises Científicas Reproduzíveis"</span> <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName"></span> está licenciada com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons - Atribuição  4.0 Internacional</a>
+R para Análises Científicas Reproduzíveis está licenciada com uma <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons - Atribuição  4.0 Internacional</a>
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
